@@ -1,0 +1,69 @@
+# CMake build directories
+build/
+Build/
+cmake-build-*/
+
+# Local example builds
+examples/*/build/
+examples/auto_threading/build/
+examples/manual_threading/build/
+
+# Compiled object files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# CMake cache and temporary files
+CMakeCache.txt
+cmake_install.cmake
+CMakeFiles/
+*.cmake
+
+# IDE and editor files
+.vscode/
+.idea/
+*.cbp
+*.codeblocks
+*.user
+*.workspace
+*.layout
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# Ninja build system
+.ninja_deps
+.ninja_log
+rules.ninja
+build.ninja
+
+# Compiler output
+compile_commands.json
+*.d
+
+# Python and other generated files
+__pycache__/
+*.pyc
+*.pyo

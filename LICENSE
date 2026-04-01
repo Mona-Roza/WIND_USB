@@ -1,0 +1,73 @@
+BSD 2-Clause License
+
+Copyright (c) 2025, WIND_USB Library Contributors
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+---
+
+THIRD-PARTY LICENSES
+====================
+
+This library depends on and interfaces with:
+
+1. USBPcap Driver
+   - License: GPLv2 (GNU General Public License v2)
+   - Source: https://github.com/desowin/usbpcap
+   - Copyright: The USBPcap project contributors
+   - Note: The USBPcap **driver** is licensed under GPLv2. When using this
+     library with the USBPcap driver, you must comply with the GPLv2 terms.
+
+2. USBPcapCMD (reference tools)
+   - License: BSD 2-Clause
+   - Source: https://github.com/desowin/usbpcap
+   - Copyright: The USBPcap project contributors
+
+---
+
+IMPORTANT COMPLIANCE NOTES
+==========================
+
+When using WIND_USB library with the USBPcap driver:
+
+- The WIND_USB library code itself is provided under the BSD 2-Clause license.
+- The USBPcap **driver** (a system driver distributed separately) is licensed
+  under GPLv2.
+- If you redistribute this library with the USBPcap driver or create
+  derivative works that link to the GPLv2 USBPcap driver, you should:
+  
+  1. Include a copy of the GPLv2 license with your distribution
+  2. Make source code available as per GPLv2 requirements
+  3. Include proper attribution to the USBPcap project
+  4. Clearly document the use of GPLv2 components
+
+For more information on GPLv2:
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+For more information on BSD 2-Clause:
+https://opensource.org/licenses/BSD-2-Clause
+
+---
+
+If you have questions about licensing compliance, consult with a legal
+professional or contact the USBPcap project maintainers.
